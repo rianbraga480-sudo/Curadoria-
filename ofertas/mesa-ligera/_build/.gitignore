@@ -1,0 +1,4 @@
+html/
+html_img/
+jobs_*.json
+__pycache__/
